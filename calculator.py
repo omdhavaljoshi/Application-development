@@ -41,4 +41,4 @@ for i in range(len(buttons)):
 clr_button = Button(screen,text="Clear",command = clear_input)
 clr_button.grid(row=5,column=0,ipady = 10, ipadx = 48,padx = 2,pady = 2,columnspan=4)
 
-screen.mainloop()
+screen.mainloop() 
