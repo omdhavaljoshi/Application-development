@@ -1,0 +1,38 @@
+<html>
+
+<head>
+    <title>Calculator</title>
+    <style>
+        .c1 {
+            width: 80%;
+            height: 90%;
+            color: white;
+            background: linear-gradient(red, blue);
+            margin: 20px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="c1">
+        <div>
+            <h1>Calculator</h1>
+            <form method = "post">
+                <input typ="number" name="number1" required>
+                <input typ="number" name="number2" required>
+                <br>
+                <button type="submit" name="operation" value = "+">+</button>
+                <button type="submit" name="operation" value = "-">-</button>
+                <button type="submit" name="operation" value = "*">*</button>
+                <button type="submit" name="operation" value = "/">/</button>
+            </form>
+        </div>
+
+        <h1>{{result}}</h1>
+    </div>
+</body>
+
+</html>
